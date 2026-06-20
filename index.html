@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Integración de fases de implementación ERP con mejores prácticas ITIL para mejorar la gestión empresarial y operación de TI." />
+  <title>ERP + ITIL | Integración por fases</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ======== HEADER ======== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="#inicio" class="brand" aria-label="Inicio">
+        <div class="brand-emblem">
+          <span class="brand-initials">UNAM</span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">ERP &amp; ITIL</span>
+          <span class="brand-subtitle">Integración por Fases</span>
+        </div>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+
+          <li class="has-dropdown">
+            <button class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+              Conceptos <span class="arrow">&#9660;</span>
+            </button>
+            <ul class="dropdown-menu" role="menu">
+              <li><a href="#erp-intro" role="menuitem">¿Qué es ERP?</a></li>
+              <li><a href="#itil-intro" role="menuitem">¿Qué es ITIL?</a></li>
+              <li><a href="#integracion-matriz" role="menuitem">Integración</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#erp-fases" class="nav-link">Implementación ERP</a></li>
+          <li><a href="#recursos" class="nav-link">Recursos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="hero-tag reveal">Licenciatura en Informática</p>
+        <h1 class="hero-title reveal">
+          Implementación ERP<br/>
+          <span class="accent">integrada con ITIL</span>
+        </h1>
+        <p class="hero-desc reveal">
+          Descubre cómo las fases de un proyecto de implementación de ERP integran las mejores prácticas de ITIL para transformar la gestión empresarial, elevar la calidad del servicio de TI y garantizar la continuidad operativa.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#erp-intro" class="btn btn-primary">Explorar ERP</a>
+          <a href="#itil-intro" class="btn btn-outline">Conocer ITIL</a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- ======== INTRO CARDS ======== -->
+    <section class="intro-cards container" id="intro-cards">
+      <div class="card-grid-3 reveal-group">
+        <div class="intro-card reveal">
+          <div class="intro-card-icon icon-erp"></div>
+          <h3>ERP</h3>
+          <p>Sistema integrado que unifica procesos de negocio: finanzas, recursos humanos, cadena de suministro, manufactura y más, en una sola plataforma.</p>
+        </div>
+        <div class="intro-card reveal">
+          <div class="intro-card-icon icon-plus"></div>
+          <h3>Sinergia</h3>
+          <p>La integración de ERP e ITIL elimina silos, reduce riesgos de implementación y asegura que el sistema soporte los niveles de servicio acordados.</p>
+        </div>
+        <div class="intro-card reveal">
+          <div class="intro-card-icon icon-itil"></div>
+          <h3>ITIL</h3>
+          <p>Marco de referencia de mejores prácticas para la gestión de servicios de TI, orientado a alinear los servicios tecnológicos con las necesidades del negocio.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ERP INTRO ======== -->
+    <section class="section section-light" id="erp-intro">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Sistemas ERP</span>
+          <h2>¿Qué es un sistema ERP?</h2>
+          <p class="section-lead">Enterprise Resource Planning — Planificación de Recursos Empresariales</p>
+        </div>
+        <div class="two-col reveal">
+          <div class="col-text">
+            <p>Un <strong>ERP</strong> (Enterprise Resource Planning) es una solución de software que integra y automatiza los procesos esenciales de una organización en un sistema centralizado. Actúa como el <em>sistema nervioso central</em> de la empresa, proporcionando visibilidad en tiempo real de todos los flujos de información.</p>
+            <p>La implementación de un ERP no es simplemente instalar software: es un proyecto de transformación organizacional que requiere planificación cuidadosa, gestión del cambio y alineación con los objetivos estratégicos del negocio.</p>
+            <ul class="feature-list">
+              <li>Integración de datos en tiempo real</li>
+              <li>Automatización de procesos operativos</li>
+              <li>Reportes y analítica centralizada</li>
+              <li>Reducción de redundancias e inconsistencias</li>
+              <li>Escalabilidad y flexibilidad operativa</li>
+            </ul>
+          </div>
+          <div class="col-visual">
+            <div class="erp-diagram">
+              <div class="erp-center">ERP</div>
+              <div class="erp-module mod-1">Finanzas</div>
+              <div class="erp-module mod-2">RRHH</div>
+              <div class="erp-module mod-3">Logística</div>
+              <div class="erp-module mod-4">Producción</div>
+              <div class="erp-module mod-5">Ventas</div>
+              <div class="erp-module mod-6">Compras</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ERP FASES ======== -->
+    <section class="section section-dark" id="erp-fases">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Metodología</span>
+          <h2>Fases de Implementación ERP</h2>
+          <p class="section-lead">Un proyecto ERP exitoso sigue un ciclo estructurado de cinco etapas interdependientes</p>
+        </div>
+
+        <div class="phases-timeline">
+
+          <div class="phase-item reveal" data-phase="1">
+            <div class="phase-number">01</div>
+            <div class="phase-content">
+              <h3>Planificación y Estrategia</h3>
+              <p>Se definen la visión, el alcance y los objetivos estratégicos del proyecto. Se conforma el equipo de trabajo, se establece el presupuesto y el cronograma maestro. Se realiza el diagnóstico del estado actual (AS-IS), el mapeo de procesos objetivo (TO-BE) y el análisis de brechas (Gap Analysis) para fundamentar las decisiones de implementación.</p>
+              <div class="phase-tags">
+                <span class="tag">Diagnóstico AS-IS / TO-BE</span>
+                <span class="tag">Gap Analysis</span>
+                <span class="tag">Alcance</span>
+                <span class="tag">Stakeholders</span>
+                <span class="tag">Cronograma</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="phase-item reveal" data-phase="2">
+            <div class="phase-number">02</div>
+            <div class="phase-content">
+              <h3>Diseño y Configuración</h3>
+              <p>Se diseña el modelo de negocio dentro del ERP: configuración de módulos, definición de flujos de trabajo, diseño de formularios, reportes y estructuras organizativas. Se documenta el Blueprint funcional del sistema y se establecen los parámetros base que regirán toda la plataforma.</p>
+              <div class="phase-tags">
+                <span class="tag">Blueprint funcional</span>
+                <span class="tag">Configuración</span>
+                <span class="tag">Parametrización</span>
+                <span class="tag">Arquitectura</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="phase-item reveal" data-phase="3">
+            <div class="phase-number">03</div>
+            <div class="phase-content">
+              <h3>Desarrollo y Pruebas</h3>
+              <p>Se desarrollan las personalizaciones (RICEF: Reports, Interfaces, Conversions, Enhancements, Forms) y las integraciones con sistemas externos. En paralelo, se ejecutan pruebas unitarias, de integración, de regresión y de aceptación del usuario (UAT) en ambientes controlados, validando cada escenario de negocio antes de avanzar.</p>
+              <div class="phase-tags">
+                <span class="tag">RICEF</span>
+                <span class="tag">Integraciones</span>
+                <span class="tag">UAT</span>
+                <span class="tag">Pruebas de regresión</span>
+                <span class="tag">Control de calidad</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="phase-item reveal" data-phase="4">
+            <div class="phase-number">04</div>
+            <div class="phase-content">
+              <h3>Preparación Final</h3>
+              <p>Se ejecuta la migración de datos históricos y maestros mediante procesos ETL (Extracción, Transformación y Carga), validando su calidad e integridad. Simultáneamente, se capacita a los usuarios finales y administradores del sistema, y se consolida la gestión del cambio organizacional para asegurar la adopción del nuevo ERP.</p>
+              <div class="phase-tags">
+                <span class="tag">Migración ETL</span>
+                <span class="tag">Calidad de datos</span>
+                <span class="tag">Capacitación</span>
+                <span class="tag">Gestión del cambio</span>
+                <span class="tag">Documentación</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="phase-item reveal" data-phase="5">
+            <div class="phase-number">05</div>
+            <div class="phase-content">
+              <h3>Go-Live / Soporte</h3>
+              <p>Se realiza el lanzamiento oficial del sistema en producción (cutover), con el corte de los sistemas legados y la activación del ERP. Se establece un período de hypercare con supervisión intensiva durante las primeras semanas. Posteriormente se formaliza el modelo de soporte: mesa de ayuda, gestión de incidentes por niveles y optimización continua del sistema.</p>
+              <div class="phase-tags">
+                <span class="tag">Cutover</span>
+                <span class="tag">Hypercare</span>
+                <span class="tag">Mesa de ayuda</span>
+                <span class="tag">SLA</span>
+                <span class="tag">Optimización continua</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ERP CICLO ======== -->
+    <section class="section section-light" id="erp-ciclo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Ciclo de Vida</span>
+          <h2>Ciclo de Vida del ERP</h2>
+          <p class="section-lead">Un ERP no es un proyecto con fin definido, sino un activo estratégico en evolución permanente</p>
+        </div>
+        <div class="lifecycle-cards card-grid-4 reveal-group">
+          <div class="lifecycle-card reveal">
+            <div class="lc-step">1</div>
+            <h4>Selección</h4>
+            <p>Evaluación de proveedores, RFP, demostraciones y selección de la plataforma que mejor se adapta a las necesidades de negocio.</p>
+          </div>
+          <div class="lifecycle-card reveal">
+            <div class="lc-step">2</div>
+            <h4>Implementación</h4>
+            <p>Ejecución del proyecto siguiendo las 8 fases descritas: desde la planificación hasta el go-live y soporte inicial.</p>
+          </div>
+          <div class="lifecycle-card reveal">
+            <div class="lc-step">3</div>
+            <h4>Operación</h4>
+            <p>Uso productivo del sistema con soporte de nivel 1, 2 y 3, gestión de actualizaciones y monitoreo de rendimiento.</p>
+          </div>
+          <div class="lifecycle-card reveal">
+            <div class="lc-step">4</div>
+            <h4>Optimización</h4>
+            <p>Mejora continua del sistema: nuevos módulos, funcionalidades, integraciones y alineación con cambios organizacionales.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ITIL INTRO ======== -->
+    <section class="section section-navy" id="itil-intro">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Marco ITIL</span>
+          <h2>¿Qué es ITIL?</h2>
+          <p class="section-lead">Information Technology Infrastructure Library — La guía de mejores prácticas para la gestión de servicios de TI</p>
+        </div>
+        <div class="two-col reveal">
+          <div class="col-text">
+            <p><strong>ITIL</strong> (Information Technology Infrastructure Library) es un conjunto de mejores prácticas reconocidas internacionalmente para la planificación, provisión, soporte y mejora de los servicios de TI. En su versión 4 (ITIL 4), se centra en la cocreación de valor entre los proveedores y los consumidores de servicios de TI.</p>
+            <p>ITIL no es una metodología rígida, sino un marco flexible adaptable a organizaciones de cualquier tamaño e industria. Su sistema de gestión de servicios (SMS) proporciona una guía práctica para gestionar servicios tecnológicos de forma eficiente y alineada al negocio.</p>
+            <div class="itil-principles">
+              <h4>7 Principios Guía de ITIL 4</h4>
+              <ol class="principles-list">
+                <li>Centrarse en el valor</li>
+                <li>Comenzar donde se está</li>
+                <li>Progresar iterativamente con retroalimentación</li>
+                <li>Colaborar y promover la visibilidad</li>
+                <li>Pensar y trabajar de forma holística</li>
+                <li>Mantenerlo simple y práctico</li>
+                <li>Optimizar y automatizar</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-visual">
+            <div class="svs-diagram">
+              <div class="svs-outer">
+                <div class="svs-label-top">Demanda / Oportunidad</div>
+                <div class="svs-chain">
+                  <div class="svs-box">Cadena de Valor del Servicio</div>
+                  <div class="svs-components">
+                    <span>Planear</span>
+                    <span>Mejorar</span>
+                    <span>Involucrar</span>
+                    <span>Diseñar</span>
+                    <span>Obtener</span>
+                    <span>Entregar</span>
+                    <span>Apoyar</span>
+                  </div>
+                </div>
+                <div class="svs-label-bot">Valor</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ITIL PRACTICAS ======== -->
+    <section class="section section-light" id="itil-practicas">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Prácticas ITIL 4</span>
+          <h2>Prácticas Clave de ITIL</h2>
+          <p class="section-lead">Las 34 prácticas de ITIL 4 cubren desde la gestión técnica hasta la gestión organizacional</p>
+        </div>
+
+        <div class="accordion reveal" id="itil-accordion">
+
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="acc-icon acc-mgmt"></span>
+              <span class="acc-title">Gestión de Incidentes</span>
+              <span class="acc-arrow">+</span>
+            </button>
+            <div class="accordion-body">
+              <p>Restaura la operación normal del servicio lo más rápido posible y minimiza el impacto adverso sobre las operaciones del negocio.</p>
+              <div class="acc-grid">
+                <div class="acc-detail">
+                  <strong>Objetivo</strong>
+                  <p>Minimizar el impacto negativo de los incidentes restableciéndolo al estado operativo normal.</p>
+                </div>
+                <div class="acc-detail">
+                  <strong>Actividades clave</strong>
+                  <ul>
+                    <li>Identificación y registro del incidente</li>
+                    <li>Clasificación y priorización</li>
+                    <li>Diagnóstico y escalamiento</li>
+                    <li>Resolución y cierre</li>
+                  </ul>
+                </div>
+                <div class="acc-detail">
+                  <strong>Métricas</strong>
+                  <ul>
+                    <li>MTTR (Tiempo medio de resolución)</li>
+                    <li>% incidentes resueltos en SLA</li>
+                    <li>Tasa de reapertura</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="acc-icon acc-problem"></span>
+              <span class="acc-title">Gestión de Problemas</span>
+              <span class="acc-arrow">+</span>
+            </button>
+            <div class="accordion-body">
+              <p>Reduce la probabilidad e impacto de los incidentes identificando sus causas raíz y gestionando workarounds y soluciones permanentes.</p>
+              <div class="acc-grid">
+                <div class="acc-detail">
+                  <strong>Objetivo</strong>
+                  <p>Identificar la causa raíz de incidentes recurrentes y prevenirlos a largo plazo.</p>
+                </div>
+                <div class="acc-detail">
+                  <strong>Actividades clave</strong>
+                  <ul>
+                    <li>Análisis de tendencias de incidentes</li>
+                    <li>Análisis de causa raíz (RCA)</li>
+                    <li>Gestión de errores conocidos</li>
+                    <li>Implementación de soluciones</li>
+                  </ul>
+                </div>
+                <div class="acc-detail">
+                  <strong>Herramientas</strong>
+                  <ul>
+                    <li>Diagrama de Ishikawa</li>
+                    <li>5 Porqués</li>
+                    <li>KEDB (Base de errores conocidos)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="acc-icon acc-change"></span>
+              <span class="acc-title">Gestión de Cambios</span>
+              <span class="acc-arrow">+</span>
+            </button>
+            <div class="accordion-body">
+              <p>Maximiza el número de cambios de TI exitosos asegurando que los riesgos sean apropiadamente evaluados, autorizados y gestionados.</p>
+              <div class="acc-grid">
+                <div class="acc-detail">
+                  <strong>Tipos de cambio</strong>
+                  <ul>
+                    <li>Estándar (preautorizado)</li>
+                    <li>Normal (requiere evaluación)</li>
+                    <li>Emergencia (urgente)</li>
+                  </ul>
+                </div>
+                <div class="acc-detail">
+                  <strong>Actividades clave</strong>
+                  <ul>
+                    <li>RFC (Solicitud de cambio)</li>
+                    <li>Evaluación de impacto y riesgo</li>
+                    <li>CAB (Comité asesor de cambios)</li>
+                    <li>Implementación y revisión post-cambio</li>
+                  </ul>
+                </div>
+                <div class="acc-detail">
+                  <strong>Métricas</strong>
+                  <ul>
+                    <li>Tasa de éxito de cambios</li>
+                    <li>Incidentes causados por cambios</li>
+                    <li>Tiempo de ciclo del cambio</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="acc-icon acc-config"></span>
+              <span class="acc-title">Gestión de Configuración y Activos de TI</span>
+              <span class="acc-arrow">+</span>
+            </button>
+            <div class="accordion-body">
+              <p>Asegura que la información sobre los elementos de configuración (CI) esté disponible, correcta y actualizada para apoyar otras prácticas.</p>
+              <div class="acc-grid">
+                <div class="acc-detail">
+                  <strong>CMDB</strong>
+                  <p>Base de datos de gestión de configuración que almacena los CIs y sus relaciones: hardware, software, documentación y servicios.</p>
+                </div>
+                <div class="acc-detail">
+                  <strong>Actividades clave</strong>
+                  <ul>
+                    <li>Identificación de CIs</li>
+                    <li>Control y verificación</li>
+                    <li>Auditoría de la CMDB</li>
+                    <li>Gestión del ciclo de vida de activos</li>
+                  </ul>
+                </div>
+                <div class="acc-detail">
+                  <strong>Valor para el negocio</strong>
+                  <ul>
+                    <li>Visibilidad del inventario de TI</li>
+                    <li>Análisis de impacto preciso</li>
+                    <li>Control de licencias</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="acc-icon acc-sla"></span>
+              <span class="acc-title">Gestión de Niveles de Servicio</span>
+              <span class="acc-arrow">+</span>
+            </button>
+            <div class="accordion-body">
+              <p>Establece objetivos claros para los servicios de TI y asegura que se alcancen mediante acuerdos, monitoreo y reportes de desempeño.</p>
+              <div class="acc-grid">
+                <div class="acc-detail">
+                  <strong>Tipos de acuerdo</strong>
+                  <ul>
+                    <li>SLA (con el cliente)</li>
+                    <li>OLA (interno)</li>
+                    <li>UC (con proveedores)</li>
+                  </ul>
+                </div>
+                <div class="acc-detail">
+                  <strong>Actividades clave</strong>
+                  <ul>
+                    <li>Definición de métricas y objetivos</li>
+                    <li>Monitoreo continuo del servicio</li>
+                    <li>Reportes periódicos de desempeño</li>
+                    <li>Revisión y mejora de acuerdos</li>
+                  </ul>
+                </div>
+                <div class="acc-detail">
+                  <strong>Elementos del SLA</strong>
+                  <ul>
+                    <li>Disponibilidad (%)</li>
+                    <li>Tiempo de respuesta</li>
+                    <li>Capacidad y rendimiento</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="acc-icon acc-continuity"></span>
+              <span class="acc-title">Gestión de la Continuidad del Servicio</span>
+              <span class="acc-arrow">+</span>
+            </button>
+            <div class="accordion-body">
+              <p>Asegura que los servicios de TI puedan ser recuperados y restaurados dentro de los tiempos acordados con el negocio ante eventos disruptivos.</p>
+              <div class="acc-grid">
+                <div class="acc-detail">
+                  <strong>Planes clave</strong>
+                  <ul>
+                    <li>BCP (Plan de continuidad del negocio)</li>
+                    <li>DRP (Plan de recuperación ante desastres)</li>
+                    <li>Plan de crisis</li>
+                  </ul>
+                </div>
+                <div class="acc-detail">
+                  <strong>Actividades clave</strong>
+                  <ul>
+                    <li>Análisis de impacto (BIA)</li>
+                    <li>Evaluación de riesgos</li>
+                    <li>Definición de RTO y RPO</li>
+                    <li>Pruebas de recuperación</li>
+                  </ul>
+                </div>
+                <div class="acc-detail">
+                  <strong>Métricas</strong>
+                  <ul>
+                    <li>RTO (Tiempo objetivo de recuperación)</li>
+                    <li>RPO (Punto objetivo de recuperación)</li>
+                    <li>MTBF (Tiempo medio entre fallos)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ITIL CICLO ======== -->
+    <section class="section section-dark" id="itil-ciclo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">ITIL 4</span>
+          <h2>Sistema de Valor del Servicio (SVS)</h2>
+          <p class="section-lead">ITIL 4 introduce el Sistema de Valor del Servicio como marco holístico de gestión</p>
+        </div>
+        <div class="svs-components-grid card-grid-3 reveal-group">
+          <div class="svs-card reveal">
+            <div class="svs-card-icon">&#9670;</div>
+            <h4>Principios Guía</h4>
+            <p>Recomendaciones que guían a la organización en todas las circunstancias, independientemente de los cambios en los objetivos, estrategias o tipo de trabajo.</p>
+          </div>
+          <div class="svs-card reveal">
+            <div class="svs-card-icon">&#9670;</div>
+            <h4>Gobernanza</h4>
+            <p>Conjunto de medios por los cuales una organización es dirigida y controlada, evaluando, dirigiendo y monitoreando el desempeño de los servicios.</p>
+          </div>
+          <div class="svs-card reveal">
+            <div class="svs-card-icon">&#9670;</div>
+            <h4>Cadena de Valor</h4>
+            <p>Modelo operativo que describe las actividades clave requeridas para responder a la demanda y facilitar la realización de valor.</p>
+          </div>
+          <div class="svs-card reveal">
+            <div class="svs-card-icon">&#9670;</div>
+            <h4>Prácticas</h4>
+            <p>34 prácticas de gestión organizadas en tres categorías: gestión general, gestión de servicios y gestión técnica.</p>
+          </div>
+          <div class="svs-card reveal">
+            <div class="svs-card-icon">&#9670;</div>
+            <h4>Mejora Continua</h4>
+            <p>Actividad recurrente realizada en todos los niveles para asegurar que el desempeño de la organización cumpla continuamente las expectativas de las partes interesadas.</p>
+          </div>
+          <div class="svs-card reveal">
+            <div class="svs-card-icon">&#9670;</div>
+            <h4>Cultura y Personas</h4>
+            <p>El factor humano es central en ITIL 4: las prácticas solo generan valor cuando las personas las adoptan con la actitud y habilidades adecuadas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== INTEGRACIÓN MATRIZ ======== -->
+    <section class="section section-light" id="integracion-matriz">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Integración</span>
+          <h2>Matriz de Integración ERP–ITIL</h2>
+          <p class="section-lead">Correspondencia entre las fases del proyecto ERP y las prácticas ITIL que las soportan</p>
+        </div>
+
+        <div class="matrix-tabs reveal">
+          <div class="tab-buttons" role="tablist">
+            <button class="tab-btn active" role="tab" data-tab="tab-planif" aria-selected="true">1. Planificación</button>
+            <button class="tab-btn" role="tab" data-tab="tab-diseno" aria-selected="false">2. Diseño</button>
+            <button class="tab-btn" role="tab" data-tab="tab-desarro" aria-selected="false">3. Desarrollo</button>
+            <button class="tab-btn" role="tab" data-tab="tab-prepfinal" aria-selected="false">4. Prep. Final</button>
+            <button class="tab-btn" role="tab" data-tab="tab-golive" aria-selected="false">5. Go-Live</button>
+          </div>
+
+          <div class="tab-panels">
+
+            <div class="tab-panel active" id="tab-planif" role="tabpanel">
+              <div class="matrix-content">
+                <div class="matrix-erp">
+                  <h4>Fase 1 — ERP</h4>
+                  <p><strong>Planificación y Estrategia</strong></p>
+                  <p>Definición de visión, alcance, equipo, presupuesto y cronograma. Diagnóstico AS-IS / TO-BE y Gap Analysis.</p>
+                </div>
+                <div class="matrix-connector">
+                  <div class="connector-line"></div>
+                  <div class="connector-label">soportada por</div>
+                </div>
+                <div class="matrix-itil">
+                  <h4>Prácticas ITIL</h4>
+                  <ul>
+                    <li><strong>Gestión de Niveles de Servicio:</strong> Define los SLAs que el ERP deberá cumplir una vez operativo.</li>
+                    <li><strong>Gestión del Portfolio de Servicios:</strong> Alinea el proyecto ERP con la estrategia de servicios de TI de la organización.</li>
+                    <li><strong>Gestión de Riesgos:</strong> Identifica y evalúa los riesgos del proyecto desde etapas tempranas.</li>
+                    <li><strong>Gestión de Relaciones:</strong> Facilita la comunicación con stakeholders y usuarios del negocio.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="tab-diseno" role="tabpanel">
+              <div class="matrix-content">
+                <div class="matrix-erp">
+                  <h4>Fase 2 — ERP</h4>
+                  <p><strong>Diseño y Configuración</strong></p>
+                  <p>Blueprint funcional, parametrización de módulos, diseño de flujos TO-BE y arquitectura del sistema.</p>
+                </div>
+                <div class="matrix-connector">
+                  <div class="connector-line"></div>
+                  <div class="connector-label">soportada por</div>
+                </div>
+                <div class="matrix-itil">
+                  <h4>Prácticas ITIL</h4>
+                  <ul>
+                    <li><strong>Diseño y Transición de Servicios:</strong> Documenta los nuevos servicios de TI que el ERP proveerá al negocio.</li>
+                    <li><strong>Gestión de Catálogo de Servicios:</strong> Define los servicios del ERP que serán publicados para los usuarios.</li>
+                    <li><strong>Gestión de la Disponibilidad:</strong> Incorpora requisitos de disponibilidad en el diseño de la arquitectura del ERP.</li>
+                    <li><strong>Gestión de la Capacidad:</strong> Asegura que la infraestructura soporte la carga del ERP en producción.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="tab-desarro" role="tabpanel">
+              <div class="matrix-content">
+                <div class="matrix-erp">
+                  <h4>Fase 3 — ERP</h4>
+                  <p><strong>Desarrollo y Pruebas</strong></p>
+                  <p>Personalizaciones RICEF, integraciones con sistemas externos, pruebas unitarias, de integración y UAT.</p>
+                </div>
+                <div class="matrix-connector">
+                  <div class="connector-line"></div>
+                  <div class="connector-label">soportada por</div>
+                </div>
+                <div class="matrix-itil">
+                  <h4>Prácticas ITIL</h4>
+                  <ul>
+                    <li><strong>Gestión de Cambios:</strong> Formaliza todos los cambios en ambientes de desarrollo y pruebas a través de RFCs.</li>
+                    <li><strong>Habilitación del Cambio Organizacional:</strong> Prepara a la organización para adoptar el nuevo sistema y sus procesos.</li>
+                    <li><strong>Gestión de Versiones:</strong> Controla las versiones del ERP y sus componentes durante el ciclo de desarrollo.</li>
+                    <li><strong>Validación y Pruebas:</strong> Asegura la calidad de los entregables antes de promoverlos a producción.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="tab-prepfinal" role="tabpanel">
+              <div class="matrix-content">
+                <div class="matrix-erp">
+                  <h4>Fase 4 — ERP</h4>
+                  <p><strong>Preparación Final</strong></p>
+                  <p>Migración ETL de datos maestros e históricos, capacitación de usuarios y gestión del cambio organizacional.</p>
+                </div>
+                <div class="matrix-connector">
+                  <div class="connector-line"></div>
+                  <div class="connector-label">soportada por</div>
+                </div>
+                <div class="matrix-itil">
+                  <h4>Prácticas ITIL</h4>
+                  <ul>
+                    <li><strong>Gestión del Conocimiento:</strong> Transfiere el conocimiento del ERP a usuarios y equipo de soporte mediante la SKMS.</li>
+                    <li><strong>Habilitación del Cambio Organizacional:</strong> Gestiona la transición cultural y operativa hacia el nuevo sistema.</li>
+                    <li><strong>Gestión de Activos y Configuración:</strong> Registra en la CMDB todos los elementos de configuración del ERP antes del go-live.</li>
+                    <li><strong>Gestión de la Continuidad:</strong> Prepara los planes de contingencia (DRP/BCP) que se activarán durante el cutover.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="tab-golive" role="tabpanel">
+              <div class="matrix-content">
+                <div class="matrix-erp">
+                  <h4>Fase 5 — ERP</h4>
+                  <p><strong>Go-Live / Soporte</strong></p>
+                  <p>Cutover, activación en producción, período de hypercare y modelo de soporte de operación continua.</p>
+                </div>
+                <div class="matrix-connector">
+                  <div class="connector-line"></div>
+                  <div class="connector-label">soportada por</div>
+                </div>
+                <div class="matrix-itil">
+                  <h4>Prácticas ITIL</h4>
+                  <ul>
+                    <li><strong>Gestión de Incidentes:</strong> Atiende y resuelve fallos del ERP minimizando el impacto en los procesos del negocio.</li>
+                    <li><strong>Gestión de Problemas:</strong> Investiga causas raíz de incidentes recurrentes en el ERP para prevenirlos.</li>
+                    <li><strong>Gestión de Cambios (Emergencia):</strong> Protocolo expedito para resolver bloqueos críticos durante y después del cutover.</li>
+                    <li><strong>Mejora Continua del Servicio:</strong> Ciclo CSI para optimizar el rendimiento y funcionalidades del ERP de forma continua.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== BENEFICIOS ======== -->
+    <section class="section section-dark" id="integracion-beneficios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Resultados</span>
+          <h2>Beneficios de la Integración ERP + ITIL</h2>
+          <p class="section-lead">La convergencia de ambos marcos genera un impacto medible en la gestión empresarial y de TI</p>
+        </div>
+
+        <div class="benefits-grid card-grid-3 reveal-group">
+
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">&#128200;</div>
+            <h4>Gestión Empresarial Fortalecida</h4>
+            <p>Los procesos de negocio del ERP se ejecutan con niveles de servicio definidos y monitoreados. La gestión de cambios asegura que las mejoras al sistema no interrumpan la operación.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">&#128187;</div>
+            <h4>Operación de TI Eficiente</h4>
+            <p>La CMDB documenta todos los componentes del ERP. Los cambios se gestionan con rigor. Los incidentes se resuelven dentro de los SLAs acordados con el negocio.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">&#128101;</div>
+            <h4>Soporte Superior a Usuarios</h4>
+            <p>Una mesa de servicio bien estructurada, con base de conocimiento actualizada del ERP, reduce el tiempo de resolución y mejora la satisfacción de los usuarios del sistema.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">&#128274;</div>
+            <h4>Continuidad del Servicio</h4>
+            <p>La integración del DRP con los procesos críticos del ERP garantiza que la organización pueda recuperarse rápidamente ante fallos mayores, protegiendo los datos y transacciones.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">&#128269;</div>
+            <h4>Visibilidad y Control</h4>
+            <p>Dashboards integrados que combinan métricas del ERP (KPIs de negocio) con métricas de servicio (SLAs, disponibilidad) ofrecen una vista completa del estado de la organización.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-icon">&#128293;</div>
+            <h4>Mejora Continua Estructurada</h4>
+            <p>El modelo CSI de ITIL proporciona la metodología para revisar periódicamente el desempeño del ERP y priorizar iniciativas de mejora con criterios objetivos y medibles.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== CONTINUIDAD ======== -->
+    <section class="section section-light" id="continuidad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Resiliencia</span>
+          <h2>Continuidad del Servicio en el ERP</h2>
+          <p class="section-lead">Garantizar la disponibilidad del ERP es garantizar la continuidad operativa del negocio</p>
+        </div>
+        <div class="continuity-layout reveal">
+          <div class="continuity-steps">
+            <div class="cstep">
+              <div class="cstep-num">BIA</div>
+              <div class="cstep-text">
+                <h5>Análisis de Impacto al Negocio</h5>
+                <p>Identifica los procesos críticos del ERP (cierre contable, nómina, facturación) y cuantifica el impacto económico de su indisponibilidad.</p>
+              </div>
+            </div>
+            <div class="cstep">
+              <div class="cstep-num">RPO</div>
+              <div class="cstep-text">
+                <h5>Punto Objetivo de Recuperación</h5>
+                <p>Define la pérdida máxima de datos aceptable. Determina la estrategia de backup y replicación de la base de datos del ERP.</p>
+              </div>
+            </div>
+            <div class="cstep">
+              <div class="cstep-num">RTO</div>
+              <div class="cstep-text">
+                <h5>Tiempo Objetivo de Recuperación</h5>
+                <p>Establece en cuánto tiempo debe estar el ERP operativo tras un incidente mayor. Dimensiona la infraestructura de alta disponibilidad necesaria.</p>
+              </div>
+            </div>
+            <div class="cstep">
+              <div class="cstep-num">DRP</div>
+              <div class="cstep-text">
+                <h5>Plan de Recuperación ante Desastres</h5>
+                <p>Documenta los procedimientos paso a paso para restaurar el ERP en un ambiente alternativo, con roles, responsables y tiempos definidos.</p>
+              </div>
+            </div>
+            <div class="cstep">
+              <div class="cstep-num">TEST</div>
+              <div class="cstep-text">
+                <h5>Pruebas Periódicas del DRP</h5>
+                <p>Los planes de continuidad solo son válidos si se prueban. Se recomienda realizar simulacros anuales y revisar el plan tras cada cambio mayor al ERP.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== MEJORA CONTINUA ======== -->
+    <section class="section section-navy" id="mejora-continua">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">CSI</span>
+          <h2>Mejora Continua del Servicio</h2>
+          <p class="section-lead">El modelo CSI de ITIL aplicado al ciclo de vida del ERP asegura la evolución constante del sistema</p>
+        </div>
+
+        <div class="csi-cycle reveal">
+          <div class="csi-center">
+            <span>CSI</span>
+          </div>
+          <div class="csi-steps">
+            <div class="csi-step" data-step="1">
+              <div class="csi-step-num">1</div>
+              <div class="csi-step-content">
+                <h5>¿Cuál es la visión?</h5>
+                <p>Alinear la estrategia del ERP con los objetivos del negocio a largo plazo.</p>
+              </div>
+            </div>
+            <div class="csi-step" data-step="2">
+              <div class="csi-step-num">2</div>
+              <div class="csi-step-content">
+                <h5>¿Dónde estamos ahora?</h5>
+                <p>Evaluar el estado actual del ERP: rendimiento, adopción, satisfacción de usuarios.</p>
+              </div>
+            </div>
+            <div class="csi-step" data-step="3">
+              <div class="csi-step-num">3</div>
+              <div class="csi-step-content">
+                <h5>¿Dónde queremos estar?</h5>
+                <p>Definir métricas objetivo y KPIs que el ERP debe alcanzar en el siguiente período.</p>
+              </div>
+            </div>
+            <div class="csi-step" data-step="4">
+              <div class="csi-step-num">4</div>
+              <div class="csi-step-content">
+                <h5>¿Cómo llegamos ahí?</h5>
+                <p>Planificar y ejecutar mejoras: nuevos módulos, optimizaciones de proceso, actualizaciones.</p>
+              </div>
+            </div>
+            <div class="csi-step" data-step="5">
+              <div class="csi-step-num">5</div>
+              <div class="csi-step-content">
+                <h5>¿Llegamos ahí?</h5>
+                <p>Medir y comparar resultados contra los objetivos mediante reportes y dashboards del ERP.</p>
+              </div>
+            </div>
+            <div class="csi-step" data-step="6">
+              <div class="csi-step-num">6</div>
+              <div class="csi-step-content">
+                <h5>Mantener el impulso</h5>
+                <p>Comunicar éxitos, documentar lecciones aprendidas e iniciar el siguiente ciclo de mejora.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="metrics-row reveal-group">
+          <div class="metric-card reveal">
+            <div class="metric-value" data-target="99.5">0</div>
+            <div class="metric-label">% Disponibilidad objetivo del ERP</div>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value" data-target="85">0</div>
+            <div class="metric-label">% Incidentes resueltos dentro del SLA</div>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value" data-target="95">0</div>
+            <div class="metric-label">% Éxito en gestión de cambios</div>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value" data-target="30">0</div>
+            <div class="metric-label">% Reducción en tiempo de resolución</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== RECURSOS ======== -->
+    <section class="section section-light" id="recursos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Bibliografía</span>
+          <h2>Recursos y Referencias</h2>
+          <p class="section-lead">Fuentes académicas y documentación oficial para profundizar en los temas</p>
+        </div>
+
+        <div class="resources-grid card-grid-3 reveal-group">
+
+          <div class="resource-card reveal">
+            <div class="resource-tag">Libro</div>
+            <h5>ITIL 4 Foundation</h5>
+            <p>AXELOS Ltd. (2019). <em>ITIL Foundation: ITIL 4 Edition</em>. The Stationery Office. Marco oficial de referencia para los principios y prácticas de ITIL 4.</p>
+          </div>
+
+          <div class="resource-card reveal">
+            <div class="resource-tag">Libro</div>
+            <h5>ERP Implementation</h5>
+            <p>Monk, E. &amp; Wagner, B. (2013). <em>Concepts in Enterprise Resource Planning</em>. Cengage Learning. Visión integral sobre conceptos, implementación y gestión de sistemas ERP.</p>
+          </div>
+
+          <div class="resource-card reveal">
+            <div class="resource-tag">Estándar</div>
+            <h5>ISO/IEC 20000</h5>
+            <p>Norma internacional para la gestión de servicios de TI. Compatible con ITIL, proporciona requisitos auditables para los sistemas de gestión de servicios.</p>
+          </div>
+
+          <div class="resource-card reveal">
+            <div class="resource-tag">Norma</div>
+            <h5>COBIT 2019</h5>
+            <p>ISACA (2018). <em>COBIT 2019 Framework</em>. Marco de gobernanza y gestión de TI empresarial complementario a ITIL en la alineación ERP–negocio.</p>
+          </div>
+
+          <div class="resource-card reveal">
+            <div class="resource-tag">Artículo</div>
+            <h5>ERP &amp; ITIL Alignment</h5>
+            <p>Esteve, J. &amp; Pastor, J. (2001). Analysis of Critical Success Factors Relevance Along SAP Implementation Phases. <em>AMCIS Proceedings</em>.</p>
+          </div>
+
+          <div class="resource-card reveal">
+            <div class="resource-tag">Guía</div>
+            <h5>PMBoK Guide</h5>
+            <p>Project Management Institute (2021). <em>A Guide to the Project Management Body of Knowledge</em>. 7th ed. Complementa la gestión de proyectos ERP con mejores prácticas de dirección de proyectos.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <div class="brand-emblem brand-emblem-sm">
+          <span class="brand-initials">UNAM</span>
+        </div>
+        <div>
+          <p class="footer-title">ERP &amp; ITIL — Gestión Empresarial y TI</p>
+          <p class="footer-sub">Universidad Nacional Autónoma de México</p>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Navegación del pie de página">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#erp-fases">Fases ERP</a></li>
+          <li><a href="#itil-practicas">Prácticas ITIL</a></li>
+          <li><a href="#integracion-matriz">Integración</a></li>
+          <li><a href="#mejora-continua">Mejora Continua</a></li>
+          <li><a href="#recursos">Recursos</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">
+        &copy; 2024 UNAM &mdash; Material académico elaborado con fines educativos.<br/>
+        Publicado con <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a>.
+      </p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Volver al inicio">&#8679;</button>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
